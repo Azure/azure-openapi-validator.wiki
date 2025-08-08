@@ -25,6 +25,8 @@ npm exec -- autorest \
   specification/widget/data-plane/WidgetAnalytics/readme.md
 ```
 
+Via the `--use` argument, autorest should execute the versions of `@microsoft.azure/openapi-validator*` packages in your `specs/node_modules` folder.  If you want to test a different version of a package, just update the version in `package.json` and run `npm i`.
+
 ## Packages
 - https://www.npmjs.com/package/@microsoft.azure/openapi-validator
 - https://www.npmjs.com/package/@microsoft.azure/openapi-validator-core
