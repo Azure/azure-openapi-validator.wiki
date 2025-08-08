@@ -7,9 +7,10 @@ npm i
 
 ```
 npm exec -- autorest \
+  --level=warning \
   --v3 --spectral --azure-validator --semantic-validator=false --model-validator=false \
-  --openapi-type=arm --openapi-subtype=arm \
   --use=$(pwd)/node_modules/@microsoft.azure/openapi-validator \
+  --openapi-type=arm --openapi-subtype=arm \
   --tag=package-2021-11-01 \
   specification/widget/resource-manager/Microsoft.Widget/Widget/readme.md
 ```
