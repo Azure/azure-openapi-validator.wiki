@@ -2,7 +2,7 @@
 From root of azure-rest-api-specs repo:
 
 ```
-npm i
+npm ci
 ```
 
 ```
